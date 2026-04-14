@@ -1,0 +1,5 @@
+[Running] python -u "/Users/tevin/Desktop/424HW1/assignment1_2_kevin.py"
+Vigenere Cipher Text= Pomf wvorggn uweec ral kpsdyaq nzge, kw mom amn fczpvk lo wcm. Lice gykl lpst cmn lgv't gmfl lw kxsu, i bzixk moil'k mejell zwgbir. Vgb wrer fwm lri mk ezil iss kw, lhbsszowmb a gyklnjmw issmo. Ql'c uahb ggu hmg'b ggu'pj jwem ty pnl, ezex rbtm zwvoejl ql'k dvsmo. Bzebi bz oqkdyq mv tm hkh yywe eicxydlv egrnw tul iutc.
+
+
+Decrypted Message= qhen evening comes the shadows grow, as the sun begins to set. nake care that you don't come to know, a thing that's called regret. hot what you try or what you do, throughout a carefree youth. ct's what you don't you'll come to rue, when time reveals it's truth. nhere is wisdom to be had from mistaken words and acts.

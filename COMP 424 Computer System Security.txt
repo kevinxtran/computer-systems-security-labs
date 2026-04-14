@@ -1,0 +1,19 @@
+Course Objectives:
+
+            Students shall be able to [Student Outcomes]:
+
+1. Understand basic concepts of security
+2. Demonstrate ability to write security programs that can be used by security administrators
+3. Present to an audience in a professional manner well-organized proposal for system programs, and implement and demonstrate the proposed tools
+ 
+
+Topics Covered:
+
+1. Introduction: An overview of Information Security: Confidentiality, Integrity, Availability
+2. Cryptography: Classical Ciphers, Block Ciphers, Public Key Infrastructure, Digital Signatures
+3. Security Basics: Authentication, Authorization, Accountability, Privacy, Unix/Linux Security Basics
+4. Operating System Security: Access Control, UNIX/Linux Security, Container Security, Cloud Security
+5. Web Application Security: User Authentication, Session Management, Cross Site Scripting, Cross Site Request Forgery, SQL Injection
+6. Software Security: Buffer Overflow Attacks, Format String Attacks, Secure Programming
+7. Malware: Viruses, Worms, Rootkits, Botnets
+8. Network Security: TCP/IP Security Issues, DNS Security Issues and Defenses, TLS/SSL, Firewalls, Intrusion Detection/Prevention Systems
